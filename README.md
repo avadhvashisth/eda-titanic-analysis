@@ -11,11 +11,11 @@ and insight extraction — built as Week 1 of a structured 6-month AI learning p
 
 ## Visualizations
 
-![Fare vs Age vs Survival](fare_vs_age_by_survival.png)
-![Survival by Class](survival_by_class.png)
-![Survival by gender](survival_by_gender.png)
-![Survival distribution by class](survival_distribution_by_class.png)
-![Heatmap of Fare vs Age](survivor_heatmap_fare_age.png)
+![Fare vs Age vs Survival](images/fare_vs_age_by_survival.png)
+![Survival by Class](images/survival_by_class.png)
+![Survival by gender](images/survival_by_gender.png)
+![Survival distribution by class](images/survival_distribution_by_class.png)
+![Heatmap of Fare vs Age](images/survivor_heatmap_fare_age.png)
 
 ## How to run
 
